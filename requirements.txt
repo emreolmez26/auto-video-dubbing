@@ -1,0 +1,8 @@
+# Core dependencies
+faster-whisper>=0.10.0
+deep-translator>=1.11.4
+edge-tts>=6.1.9
+moviepy>=1.0.3
+
+# Additional requirements
+numpy>=1.24.0

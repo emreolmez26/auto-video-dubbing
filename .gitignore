@@ -1,0 +1,63 @@
+# Video dosyaları
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+
+# Ses dosyaları
+*.mp3
+*.wav
+*.ogg
+audio_segments/
+
+# JSON çıktıları (isteğe bağlı - tutmak isterseniz kaldırın)
+transcription.json
+translation_*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Whisper cache
+~/.cache/huggingface/
+
+# Log dosyaları
+*.log
